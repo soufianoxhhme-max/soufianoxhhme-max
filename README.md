@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./fuji-banner.jpg" width="100%" alt="Mount Fuji Banner" />
+<br><br>
+<img src="./avatar.jpg" width="130" alt="Soufiane Avatar" />
+
 <h1><code>SOUFIANE</code></h1>
 <p><strong>Software Developer &nbsp;/&nbsp; Community-Focused Systems, Music &amp; Engineering</strong></p>
 <p>
