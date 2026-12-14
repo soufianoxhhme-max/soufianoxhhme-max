@@ -1,11 +1,15 @@
 <div align="center">
 
-<img src="./avatar.jpg" width="140" height="140" alt="Soufiane Avatar" />
+<img src="./fuji-banner.jpg" width="100%" height="210" alt="Mount Fuji 7-Eleven Banner" />
 
-# Soufiane
-**Software Developer | Systems, Web & Automation**
+<br><br>
 
-<img src="./fuji-banner.jpg" width="100%" alt="Mount Fuji Banner" />
+<img src="./avatar.jpg" width="135" height="135" alt="Soufiane Avatar" />
+
+# SOUFIANE
+**Systems & Software Engineer • Backend, Web & Automation**
+
+`Architecture` &nbsp;·&nbsp; `Clean Code` &nbsp;·&nbsp; `Problem Solving`
 
 </div>
 
@@ -13,41 +17,34 @@
 
 ## About Me
 
-* Building reliable software, clean interfaces, and practical automation tools.
-* Focused on deep technical understanding, architecture, and real-world problem solving.
-* Moving from ideas and experiments to structured, maintainable code.
+<table>
+  <tr>
+    <td width="64%" valign="top">
+      <p>
+        I am a software developer focused on building structured, reliable systems, practical automation, and clean digital products from the ground up.
+      </p>
+      <p>
+        Rather than relying on surface-level shortcuts, I care about how things work under the hood—turning technical ideas into working tools through disciplined iteration and debugging.
+      </p>
+      <p>
+        Currently sharpening core engineering fundamentals across languages, backend services, web architecture, and developer workflows.
+      </p>
+    </td>
+    <td width="36%" valign="middle" align="center">
+      <img src="./avatar.jpg" width="190" alt="Developer Portrait" />
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## Tech Stack
 
-### Core Languages
+### Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,rust,go,java&perline=8" alt="Core Languages" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,rust,go,java,cs,php,bash,sql&perline=12" alt="Languages" />
 </p>
 
-### Web & Backend
+### Backend, Web & Data
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi,flask,postgres,redis&perline=9" alt="Web and Backend" />
-</p>
-
-### Infrastructure & Tooling
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,cloudflare,sqlite&perline=6" alt="Infrastructure and Tooling" />
-</p>
-
----
-
-## Engineering Focus
-
-| Domain | Focus |
-| :--- | :--- |
-| **Backend & Scripting** | APIs, automation scripts, data processing, clean logic |
-| **Frontend & Extensions** | Interactive web interfaces, browser extensions, client state |
-| **Edge & Deployment** | Serverless workers, version control, reproducible workflows |
-
----
-
-<div align="center">
-  <sub>soufianoxhhme-max — Engineered with focus and discipline.</sub>
-</div>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,react,nextjs,vue,html,css,tailwind,postgres,mysql,mongodb,redis,sqlite&perline=8" alt="Backend Web
