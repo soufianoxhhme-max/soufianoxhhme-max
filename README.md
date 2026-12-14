@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Soufiane</h1>
+<h3 align="center">Building projects, learning & improving every day</h3>
 
-<!--
-**soufianoxhhme-max/soufianoxhhme-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:1f2937&height=140&section=header&text=Soufiane&fontSize=42&fontColor=ffffff" alt="Banner" />
+</p>
 
-Here are some ideas to get you started:
+## About Me
+* 💻 Working on coding projects and experimenting with new tools.
+* 🚀 Focused on writing cleaner code and understanding how things work.
+* 🌱 Always learning step by step.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+<p align="left">
+  <a href="https://github.com/soufianoxhhme-max" target="_blank">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+</p>
+
+## Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=py,js,html,css,git" alt="Tech Stack" />
+</p>
