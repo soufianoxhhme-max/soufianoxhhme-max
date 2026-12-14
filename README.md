@@ -1,23 +1,53 @@
-<h1 align="center">Hi 👋, I'm Soufiane</h1>
-<h3 align="center">Building projects, learning & improving every day</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,100:1f2937&height=140&section=header&text=Soufiane&fontSize=42&fontColor=ffffff" alt="Banner" />
-</p>
+<img src="./avatar.jpg" width="140" height="140" alt="Soufiane Avatar" />
+
+# Soufiane
+**Software Developer | Systems, Web & Automation**
+
+<img src="./fuji-banner.jpg" width="100%" alt="Mount Fuji Banner" />
+
+</div>
+
+---
 
 ## About Me
-* 💻 Working on coding projects and experimenting with new tools.
-* 🚀 Focused on writing cleaner code and understanding how things work.
-* 🌱 Always learning step by step.
 
-## Connect
-<p align="left">
-  <a href="https://github.com/soufianoxhhme-max" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
-  </a>
-</p>
+* Building reliable software, clean interfaces, and practical automation tools.
+* Focused on deep technical understanding, architecture, and real-world problem solving.
+* Moving from ideas and experiments to structured, maintainable code.
+
+---
 
 ## Tech Stack
+
+### Core Languages
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,git" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,rust,go,java&perline=8" alt="Core Languages" />
 </p>
+
+### Web & Backend
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,fastapi,flask,postgres,redis&perline=9" alt="Web and Backend" />
+</p>
+
+### Infrastructure & Tooling
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,linux,docker,cloudflare,sqlite&perline=6" alt="Infrastructure and Tooling" />
+</p>
+
+---
+
+## Engineering Focus
+
+| Domain | Focus |
+| :--- | :--- |
+| **Backend & Scripting** | APIs, automation scripts, data processing, clean logic |
+| **Frontend & Extensions** | Interactive web interfaces, browser extensions, client state |
+| **Edge & Deployment** | Serverless workers, version control, reproducible workflows |
+
+---
+
+<div align="center">
+  <sub>soufianoxhhme-max — Engineered with focus and discipline.</sub>
+</div>
