@@ -3,20 +3,14 @@
 <img src="./fuji-banner.jpg" alt="Mount Fuji behind a convenience store" width="100%" />
 
 <br />
-<br />
 
-<img src="./avatar.jpg" alt="Soufiane" width="160" height="160" style="border-radius: 50%; border: 3px solid #30363d; object-fit: cover;" />
+<img src="./avatar.jpg" alt="Soufiane" width="160" height="160" style="border-radius: 50%; object-fit: cover; border: 3px solid #30363d;" />
 
 # SOUFIANE
 
 ### Systems, Web, Backend and Automation Engineer
 
 Reliable software built from first principles: clear architecture, predictable data flow, and careful handling of failure.
-
-<br />
-
-![Profile views](https://komarev.com/ghpvc/?username=soufianoxhhme-max&label=Profile%20views&color=0d1117&style=flat-square&labelColor=161b22)
-![Followers](https://img.shields.io/github/followers/soufianoxhhme-max?style=flat-square&color=0d1117&labelColor=161b22)
 
 </div>
 
@@ -25,43 +19,57 @@ Reliable software built from first principles: clear architecture, predictable d
 ## About Me
 
 <table>
-  <tr>
-    <td width="65%" valign="top">
+<tr>
+<td width="65%" valign="top">
 
-I build software that holds up outside the happy path. My focus is on understanding how things work underneath, from request lifecycles and data flow to runtime behavior and failure modes, so that the systems I ship are predictable and maintainable rather than merely functional.
+**English**<br />
+I build software that holds up outside the ideal scenario. I focus on how systems work underneath, so that what I ship stays predictable and maintainable.
 
-I am a self-taught developer, and I learn by building real projects end to end: designing the architecture, wiring the components, and debugging them under realistic constraints such as rate limits, quotas, payload size, CORS, and asynchronous state.
+**Français**<br />
+Je construis des logiciels qui tiennent au-delà du scénario idéal. Je m'intéresse au fonctionnement interne des systèmes pour livrer des solutions prévisibles et faciles à maintenir.
 
-My work spans backend services, web applications, browser extensions, edge runtimes, and automation tooling. I prefer small, well-structured projects with clear boundaries, explicit error handling, and documentation that explains the reasoning behind the design, not only the usage.
+<p dir="rtl"><b>العربية</b><br />أبني برمجيات تصمد خارج السيناريو المثالي. أهتم بفهم طريقة عمل الأنظمة من الداخل، لأقدّم حلولاً متوقعة وسهلة الصيانة.</p>
 
-    </td>
-    <td width="35%" valign="middle" align="center">
+<p dir="rtl"><b>الدارجة المغربية</b><br />كنبني برامج كتبقى واقفة حتى فالحالات الصعيبة. كنهتم بفهم الأنظمة من الداخل باش نسلّمو حلول واضحة وسهلة الصيانة.</p>
 
-<img src="./avatar.jpg" alt="Soufiane, portrait in suit and tie" width="240" />
+**Español**<br />
+Construyo software que resiste más allá del escenario ideal. Me interesa entender cómo funcionan los sistemas por dentro para entregar soluciones predecibles y fáciles de mantener.
 
-    </td>
-  </tr>
+<p><b>日本語</b><br />理想的な条件だけでなく、例外や障害の場面でも安定して動くソフトウェアを作ることを大切にしています。システムの内部動作を理解し、予測可能で保守しやすいものを届けることが目標です。</p>
+
+</td>
+<td width="35%" valign="middle" align="center">
+
+<img src="./avatar.jpg" alt="Soufiane" width="220" />
+
+</td>
+</tr>
 </table>
+
+<p align="center">
+  <b>七転び八起き</b><br />
+  <i>Nana korobi ya oki</i>: fall seven times, get up eight.
+</p>
 
 ---
 
-## Tech Stack
+## Technologies
 
-### Core Languages
+<h3 align="center">Core Languages</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,ts,c,cpp,rust,go,java,cs,php,bash,sql&theme=dark" alt="Core languages" />
 </p>
 
-### Backend, Web and Data
+<h3 align="center">Backend, Web and Data</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,react,nextjs,vue,html,css,tailwind,postgres,mysql,mongodb,redis,sqlite&theme=dark" alt="Backend, web and data" />
 </p>
 
-### Infrastructure and Tooling
+<h3 align="center">Infrastructure and Tooling</h3>
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,linux,docker,kubernetes,cloudflare,aws,nginx,vim,vscode&theme=dark" alt="Infrastructure and tooling" />
 </p>
 
@@ -69,26 +77,41 @@ My work spans backend services, web applications, browser extensions, edge runti
 
 ## Engineering Matrix
 
-| Domain | Focus Areas | Stack |
+| Domain | Focus | Stack |
 | :--- | :--- | :--- |
-| **Systems and Scripting** | Automation, CLI tooling, process orchestration, file and data processing, low-level fundamentals | Python, Bash, C, C++, Rust, Go, Linux |
-| **Web and APIs** | REST API design, request validation, authentication, async state handling, browser extensions, edge functions | JavaScript, TypeScript, Node.js, Express, FastAPI, Flask, Django, React, Next.js, Cloudflare Workers |
-| **Data and Storage** | Relational modeling, query design, caching, schema evolution, data integrity | PostgreSQL, MySQL, SQLite, MongoDB, Redis |
-| **Delivery and Ops** | Containerization, reverse proxying, CI workflows, deployment, observability basics | Git, GitHub, Docker, Kubernetes, Nginx, AWS, Cloudflare |
+| **Systems and Scripting** | Automation, CLI tools, file and data processing, process orchestration | Python, Bash, C, C++, Rust, Go, Linux |
+| **Web and APIs** | REST design, input validation, async state, browser extensions, edge functions | JavaScript, TypeScript, Node.js, FastAPI, Flask, React, Cloudflare Workers |
+| **Delivery and Ops** | Containers, reverse proxies, CI workflows, deployment, observability | Git, GitHub, Docker, Kubernetes, Nginx, AWS, Cloudflare |
 
 ---
 
-## Engineering Principles
+## Statistics
 
-- **Understand before abstracting.** Read the internals, then choose the tool.
-- **Design for failure.** Timeouts, retries, quotas, and malformed input are part of the spec.
-- **Keep boundaries explicit.** Small modules, clear contracts, predictable data flow.
-- **Ship in structured increments.** Versioned releases, written decisions, reproducible builds.
+<table>
+<tr>
+<td align="center" valign="top">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=soufianoxhhme-max&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+
+</td>
+<td align="center" valign="top">
+
+<img src="https://github-readme-stats.vercel.app/api?username=soufianoxhhme-max&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=soufianoxhhme-max&theme=dark&hide_border=true" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=soufianoxhhme-max&theme=github-compact" alt="Contribution graph" />
+</p>
 
 ---
 
-<div align="center">
-
-<sub>soufianoxhhme-max</sub>
-
-</div>
+<p align="center">
+  <sub>soufianoxhhme-max</sub>
+</p>
